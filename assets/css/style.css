@@ -29,7 +29,7 @@ nav a:hover, nav a:focus-visible { color: var(--accent); border-color: var(--acc
 
 .hero { min-height: calc(100vh - 76px); padding: clamp(64px, 10vh, 112px) clamp(24px, 8vw, 128px) 40px; position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(280px, .7fr); align-items: center; gap: 6vw; }
 .hero-grid { position: absolute; inset: 0; opacity: .32; pointer-events: none; background-image: linear-gradient(rgba(31,74,66,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(31,74,66,.1) 1px,transparent 1px); background-size: 48px 48px; mask-image: linear-gradient(to right, transparent 4%, black 40%, transparent 95%); }
-.hero-copy, .identity-card, .stats { position: relative; z-index: 1; }
+.hero-copy, .identity-card, .academic-profiles { position: relative; z-index: 1; }
 .eyebrow { color: var(--accent); font-size: 11px; font-weight: 800; letter-spacing: .19em; text-transform: uppercase; }
 .availability { display: inline-flex; align-items: center; gap: 8px; margin: 24px 0 18px; font-size: 12px; color: var(--green); background: #e8eee9; border-radius: 99px; padding: 8px 12px; }
 .availability > span:first-child { width: 7px; height: 7px; background: #4f8a65; border-radius: 50%; box-shadow: 0 0 0 4px rgba(79,138,101,.13); flex: none; }
@@ -51,11 +51,15 @@ h1 span { display: inline-block; font-family: "Songti SC", SimSun, serif; font-s
 .identity-meta p { margin: 0; font-size: 9px; letter-spacing: .19em; color: var(--accent); font-weight: 800; }
 .identity-meta strong { font: 500 17px Georgia, serif; }
 .identity-meta span { color: var(--muted); font-size: 12px; }
-.stats { grid-column: 1/-1; display: flex; gap: 0; margin-top: 42px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.stats div { padding: 20px 5vw 20px 0; margin-right: 5vw; display: flex; align-items: baseline; gap: 12px; border-right: 1px solid var(--line); }
-.stats div:last-child { border: 0; }
-.stats strong { font: 500 27px Georgia, serif; color: var(--green); }
-.stats span { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; }
+.academic-profiles { grid-column: 1/-1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 42px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); scroll-margin-top: 96px; }
+.academic-profiles a { position: relative; min-width: 0; padding: 23px 46px 22px 0; margin-right: 28px; border-right: 1px solid var(--line); display: grid; align-content: start; gap: 7px; transition: color .2s, transform .2s; }
+.academic-profiles a:last-child { border-right: 0; margin-right: 0; }
+.academic-profiles a:hover, .academic-profiles a:focus-visible { color: var(--accent); transform: translateY(-2px); }
+.profile-kicker { color: var(--muted); font-size: 9px; font-weight: 800; letter-spacing: .14em; }
+.academic-profiles strong { color: var(--green); font: 500 19px Georgia, serif; }
+.academic-profiles a:hover strong, .academic-profiles a:focus-visible strong { color: var(--accent); }
+.profile-detail { color: var(--muted); font-size: 11px; line-height: 1.45; overflow-wrap: anywhere; }
+.profile-arrow { position: absolute; right: 2px; top: 24px; color: var(--accent); font-size: 16px; }
 
 .section { padding: 104px clamp(24px, 8vw, 128px); border-top: 1px solid var(--line); }
 .section-label { font-size: 12px; letter-spacing: .15em; font-weight: 800; text-transform: uppercase; display: flex; gap: 16px; align-items: center; color: var(--green); }
@@ -105,8 +109,10 @@ footer span:last-child { justify-self: end; color: #97a49f; }
   nav { display: none; }
   .hero { grid-template-columns: 1fr; padding-top: 64px; }
   .identity-card { justify-self: start; width: min(80%, 340px); }
-  .stats { flex-wrap: wrap; }
-  .stats div { flex: 1; min-width: 150px; }
+  .academic-profiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .academic-profiles a { margin-right: 24px; border-bottom: 1px solid var(--line); }
+  .academic-profiles a:nth-child(2) { border-right: 0; margin-right: 0; }
+  .academic-profiles a:nth-last-child(-n+2) { border-bottom: 0; }
   .about, .experience-section { grid-template-columns: 1fr; }
   .research-grid { grid-template-columns: repeat(2, 1fr); }
   .research-grid article:nth-child(2) { border-right: 0; }
@@ -121,8 +127,10 @@ footer span:last-child { justify-self: end; color: #97a49f; }
   .lede { font-size: 15px; }
   .hero-actions { flex-wrap: wrap; }
   .identity-card { width: 100%; transform: none; }
-  .stats { margin-top: 20px; }
-  .stats div { margin-right: 0; padding: 14px; border-bottom: 1px solid var(--line); }
+  .academic-profiles { grid-template-columns: 1fr; margin-top: 28px; }
+  .academic-profiles a { margin-right: 0; padding: 20px 42px 20px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+  .academic-profiles a:nth-last-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .academic-profiles a:last-child { border-bottom: 0; }
   .section { padding: 72px 20px; }
   .section-heading { display: block; }
   .section-heading > p { margin-top: 22px; }
