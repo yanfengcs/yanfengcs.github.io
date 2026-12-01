@@ -11,6 +11,7 @@ Live site: <https://yanfengcs.github.io/>
 - Biomedical information extraction
 - Domain adaptation with LoRA/QLoRA
 - Knowledge graphs and intelligent agents
+- Multimodal sequential recommendation
 
 ## Local preview
 

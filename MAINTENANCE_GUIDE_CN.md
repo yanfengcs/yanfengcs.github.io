@@ -67,32 +67,11 @@ yanfengcs.github.io/
 - 双盲审稿论文：在会议明确允许公开前，不要把题目和作者信息放到主页。
 - 不要公开审稿意见、稿件编号、编辑姓名或投稿系统截图。
 
-## 四、把Applied Sciences状态改成已录用
+## 四、论文正式上线后更新状态
 
-收到正式Acceptance Letter以后再修改。
+打开出版社的文章页面，核对正式题名、作者顺序、首次上线日期和单篇 DOI。在主页对应条目显示 DOI 并链接到 `https://doi.org/` 下的完整地址，把两种语言的状态改为 `Published` / `已发表`。已有的公开复现代码可保留为独立链接。
 
-1. 在 `index.html` 搜索论文标题：
-
-```text
-Biomedical Text Mining and Information Extraction
-```
-
-2. 将：
-
-```html
-<span class="lang-en">Under review</span>
-<span class="lang-zh" hidden>审稿中</span>
-```
-
-改为：
-
-```html
-<span class="lang-en">Accepted</span>
-<span class="lang-zh" hidden>已录用</span>
-```
-
-3. 正式上线并获得DOI后，把GitHub代码链接改成文章DOI。
-4. 可以在作者信息后补充卷号、期号、文章号和年份。
+例如，Applied Sciences 论文的 DOI 为 `10.3390/app16167956`，卷期及文章号为 `16(16), 7956`。同步检查下载版英文简历的论文状态。
 
 ## 五、更新PDF简历
 
@@ -142,10 +121,10 @@ assets/img/feng-yan-profile.jpg
 
 ```text
 Email:          20210221l@hit.edu.cn
-Google Scholar: https://scholar.google.com/citations?user=J7wPHEMAAAAJ&hl=en
+Google Scholar: https://scholar.google.com/citations?user=J7wPHEMAAAAJ
 ORCID:          https://orcid.org/0009-0009-7118-4576
 GitHub:         https://github.com/yanfengcs
-ResearchGate:   https://www.researchgate.net/scientific-contributions/Feng-Yan-2322901429
+ResearchGate:   https://www.researchgate.net/profile/Feng-Yan-69
 ```
 
 修改链接时还要检查页面顶部的JSON-LD结构化数据，确保搜索引擎信息同步更新。
